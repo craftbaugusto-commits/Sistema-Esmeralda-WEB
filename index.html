@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Esmeralda — Decisión Satelital para el Pequeño Agricultor de LAC</title>
+  <meta name="description"
+    content="Sistema Esmeralda: plataforma de decisión satelital que conecta datos Copernicus con el pequeño agricultor de América Latina. Score de Resiliencia, IA multimodal, mercado agroecológico y red comunitaria.">
+  <meta property="og:title" content="Sistema Esmeralda — El satélite ya mira tu parcela">
+  <meta property="og:description"
+    content="Plataforma de decisión satelital para el pequeño agricultor de LAC. Copernicus + IA + Inclusión financiera.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/satellite_hero.png">
+  <meta name="theme-color" content="#0d2218">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛰</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ══════ PARTICLES ══════ -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ══════ NAVBAR ══════ -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">🛰</span>
+        ESMERALDA
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#problema">Problema</a></li>
+        <li><a href="#innovacion">Innovación</a></li>
+        <li><a href="#copernicus">Copernicus</a></li>
+        <li><a href="#score">Score</a></li>
+        <li><a href="#modulos">Módulos</a></li>
+        <li><a href="#equipo">Equipo</a></li>
+        <li><a href="#impacto" class="nav-cta">Ver Impacto</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════
+       HERO
+       ══════════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="assets/earth_from_space.png" alt="Vista satelital de Centroamérica desde el espacio" loading="eager">
+    </div>
+    <div class="hero-orbit"></div>
+    <div class="hero-orbit-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        CopernicusLAC Hackathon 2026 · Challenge 1
+      </div>
+
+      <h1>
+        <span class="line-1">Sistema Esmeralda</span>
+        <span class="line-2">Decisión Satelital</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        El satélite ya mira tu parcela cada 5 días.<br>
+        <strong style="color: #00ff88;">Esmeralda te lo dice en tu idioma.</strong>
+      </p>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="stat-number"><span class="counter" data-target="137" data-suffix="M">0</span></div>
+          <div class="stat-label">Personas en inseguridad alimentaria LAC</div>
+          <div class="stat-source">FAO 2024</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-number"><span class="counter" data-target="80" data-suffix="%">0</span></div>
+          <div class="stat-label">Unidades productivas son pequeños agricultores</div>
+          <div class="stat-source">FAO 2023</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-number"><span class="counter" data-target="73" data-suffix="%">0</span></div>
+          <div class="stat-label">Sin acceso a crédito formal</div>
+          <div class="stat-source">BID/FAO 2023</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-number"><span class="counter" data-target="3" data-suffix="%">0</span></div>
+          <div class="stat-label">Con acceso a alerta satelital</div>
+          <div class="stat-source">CIAT 2022</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="mouse"></div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       PROBLEMA
+       ══════════════════════════════════════════════════ -->
+  <section class="section grid-bg" id="problema">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">01 · El Problema</span>
+        <h2 class="section-title">Una Historia Antes Que un Dato</h2>
+      </div>
+
+      <div class="story-block reveal">
+        <p>
+          Don Carlos cultiva 2.5 hectáreas de frijol y maíz en Chinandega, Nicaragua — heredadas de su padre.
+          Tiene teléfono básico, WhatsApp y datos móviles insuficientes para banda ancha.
+          En 2021 perdió el <strong class="highlight">45% de su cosecha</strong> de maíz por una sequía que llegó dos
+          semanas antes de lo esperado. No tenía cómo anticiparlo.
+        </p>
+        <p style="margin-top: 14px;">
+          Un satélite Sentinel-2 pasó sobre su parcela cada 5 días ese año y <strong class="highlight">detectó el estrés
+            hídrico 12 días antes</strong> de que fuera visible. Don Carlos no lo supo.
+        </p>
+        <span class="story-author">Sistema Esmeralda existe para que eso no vuelva a pasar.</span>
+      </div>
+
+      <p class="reveal" style="margin-top: 30px; font-size: 1rem; color: var(--text-secondary); max-width: 800px;">
+        América Latina concentra el <strong class="highlight">23% de la tierra cultivable</strong> del planeta y el
+        <strong class="highlight">31% del agua dulce</strong> renovable mundial.
+        Y sin embargo, 137 millones de personas enfrentan inseguridad alimentaria. La paradoja no tiene origen en la
+        geografía:
+        <strong style="color: var(--text-white);">tiene origen en la información.</strong>
+      </p>
+
+      <!-- Country data table -->
+      <div class="data-table-wrapper reveal" style="margin-top: 40px;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>País</th>
+              <th>% Fuerza Laboral Agrícola</th>
+              <th>Pequeños Agricultores</th>
+              <th>% Con Asesoría Técnica</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>🇬🇹 Guatemala</td>
+              <td>34%</td>
+              <td>3.1 M</td>
+              <td>&lt; 8%</td>
+            </tr>
+            <tr>
+              <td>🇭🇳 Honduras</td>
+              <td>29%</td>
+              <td>1.4 M</td>
+              <td>&lt; 7%</td>
+            </tr>
+            <tr>
+              <td>🇳🇮 Nicaragua</td>
+              <td>31%</td>
+              <td>0.9 M</td>
+              <td>&lt; 6%</td>
+            </tr>
+            <tr>
+              <td>🇸🇻 El Salvador</td>
+              <td>18%</td>
+              <td>0.5 M</td>
+              <td>&lt; 9%</td>
+            </tr>
+            <tr>
+              <td>🇧🇴 Bolivia</td>
+              <td>25%</td>
+              <td>2.2 M</td>
+              <td>&lt; 5%</td>
+            </tr>
+            <tr>
+              <td>🇵🇪 Perú</td>
+              <td>26%</td>
+              <td>3.8 M</td>
+              <td>&lt; 10%</td>
+            </tr>
+            <tr>
+              <td>🇨🇴 Colombia</td>
+              <td>17%</td>
+              <td>3.2 M</td>
+              <td>&lt; 12%</td>
+            </tr>
+            <tr>
+              <td>🇲🇽 México</td>
+              <td>13%</td>
+              <td>5.4 M</td>
+              <td>&lt; 15%</td>
+            </tr>
+            <tr class="row-total">
+              <td>TOTAL LAC (est.)</td>
+              <td>~22% promedio</td>
+              <td>~17 millones</td>
+              <td>&lt; 10% promedio</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="reveal"
+        style="margin-top: 20px; font-size: 0.78rem; color: var(--text-muted); font-family: var(--font-mono);">
+        Fuentes: OIT 2023, FAO 2023, CEPAL 2024, CIAT 2022
+      </p>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       INNOVACIÓN
+       ══════════════════════════════════════════════════ -->
+  <section class="section scan-overlay" id="innovacion">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">02 · La Innovación</span>
+        <h2 class="section-title">Un Sistema de Decisión Satelital</h2>
+        <p class="section-subtitle">
+          Sistema Esmeralda no es una app agrícola. Es un <strong class="highlight">sistema de decisión</strong>.
+          La cadena completa que lo hace funcionar:
+        </p>
+      </div>
+
+      <!-- Chain flow -->
+      <div class="chain-flow reveal">
+        <div class="chain-step">
+          <div class="chain-icon">🛰</div>
+          <span class="chain-label">Dato Satelital</span>
+        </div>
+        <span class="chain-arrow">→</span>
+        <div class="chain-step">
+          <div class="chain-icon">📊</div>
+          <span class="chain-label">Score de Resiliencia</span>
+        </div>
+        <span class="chain-arrow">→</span>
+        <div class="chain-step">
+          <div class="chain-icon">💬</div>
+          <span class="chain-label">Granjerita IA</span>
+        </div>
+        <span class="chain-arrow">→</span>
+        <div class="chain-step">
+          <div class="chain-icon">🏦</div>
+          <span class="chain-label">Mercado & Finanzas</span>
+        </div>
+        <span class="chain-arrow">→</span>
+        <div class="chain-step">
+          <div class="chain-icon">✅</div>
+          <span class="chain-label">Decisión Accionable</span>
+        </div>
+      </div>
+
+      <p class="reveal"
+        style="text-align: center; color: var(--text-secondary); font-size: 0.95rem; max-width: 600px; margin: 0 auto 50px;">
+        Cada eslabón de esta cadena <strong class="highlight">ya existe en el prototipo</strong>. No es una promesa — es
+        lo que ya corre.
+      </p>
+
+      <blockquote class="reveal"
+        style="text-align: center; padding: 30px; background: var(--bg-glass); border: var(--border-glass); border-radius: var(--radius-md); max-width: 700px; margin: 0 auto 50px;">
+        <p style="font-size: 1rem; color: var(--text-primary); font-style: italic;">
+          Por primera vez en la historia de LAC, un agricultor sin banco tiene un <strong class="highlight">testigo
+            objetivo</strong>.
+          No lo dice el agricultor. No lo dice el banco. <strong style="color: var(--text-white);">Lo dice el
+            satélite.</strong>
+        </p>
+      </blockquote>
+
+      <!-- Innovation cards -->
+      <div class="innovation-grid">
+        <div class="innovation-card reveal stagger-1">
+          <h4 class="card-title">Score de Resiliencia</h4>
+          <p class="card-what">Califica cada parcela de 0-100 con datos satelitales independientes, sin intermediarios,
+            sin subjetividad.</p>
+          <p class="card-why">El primer instrumento de scoring crediticio agrícola. No existe en ningún mercado de LAC.
+          </p>
+        </div>
+        <div class="innovation-card reveal stagger-2">
+          <h4 class="card-title">IA Multimodal 3D</h4>
+          <p class="card-what">Convierte datos satelitales complejos en acción simple por voz, sin requerir
+            alfabetización digital.</p>
+          <p class="card-why">No es un chatbot bonito — es la capa de accesibilidad que hace que el sistema no muera en
+            la primera pantalla.</p>
+        </div>
+        <div class="innovation-card reveal stagger-3">
+          <h4 class="card-title">Panel Financiero EO</h4>
+          <p class="card-what">Proyecta ingresos, costos, ROI y recomendación de crédito en tiempo real desde el
+            satélite.</p>
+          <p class="card-why">Convierte el dato de observación terrestre en decisión económica para el agricultor, la
+            cooperativa y el banco.</p>
+        </div>
+        <div class="innovation-card reveal stagger-4">
+          <h4 class="card-title">Mercado Agroecológico</h4>
+          <p class="card-what">Venta directa sin intermediarios. Precios justificados por el Score de Resiliencia de la
+            parcela.</p>
+          <p class="card-why">El agricultor negocia desde datos, no desde urgencia. Don Carlos no volverá a vender
+            barato.</p>
+        </div>
+        <div class="innovation-card reveal stagger-5">
+          <h4 class="card-title">Red Comunitaria del Campo</h4>
+          <p class="card-what">Alertas tempranas de plagas, reportes climáticos y consejos compartidos entre
+            agricultores de la misma zona.</p>
+          <p class="card-why">La inteligencia colectiva del campo, potenciada por datos satelitales, con extensionistas
+            INTA integrados.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       COPERNICUS
+       ══════════════════════════════════════════════════ -->
+  <section class="section copernicus-section grid-bg" id="copernicus">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">03 · Uso de Copernicus</span>
+        <h2 class="section-title">Especificidad Técnica Verificable</h2>
+        <p class="section-subtitle">
+          Construido sobre el Copernicus Data Space Ecosystem y la Sentinel Hub Process API.
+          Acceso público por mandato de la UE.
+        </p>
+      </div>
+
+      <img src="assets/sentinel_data.png" alt="Visualización de datos Sentinel procesados" class="section-image reveal"
+        loading="lazy">
+
+      <!-- Sentinel tabs -->
+      <div class="sentinel-tabs reveal">
+        <button class="sentinel-tab active" data-tab="sentinel2">Sentinel-2 · Salud Vegetal</button>
+        <button class="sentinel-tab" data-tab="sentinel1">Sentinel-1 SAR · Radar</button>
+        <button class="sentinel-tab" data-tab="sentinel3">Sentinel-3 + CDS · Clima</button>
+        <button class="sentinel-tab" data-tab="apis">APIs & Plataformas</button>
+      </div>
+
+      <!-- Sentinel-2 Content -->
+      <div class="sentinel-content active" id="sentinel2">
+        <div class="data-table-wrapper reveal">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Índice / Bandas</th>
+                <th>Qué Detecta</th>
+                <th>Umbral de Alerta</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="color: var(--emerald-neon); font-family: var(--font-mono); font-weight: 600;">NDVI B8/B4</td>
+                <td>Salud general del cultivo. ≥0.6 = saludable, ≤0.2 = estrés severo.</td>
+                <td>Caída &gt;20% vs. historial de la misma semana del año anterior.</td>
+              </tr>
+              <tr>
+                <td style="color: var(--emerald-neon); font-family: var(--font-mono); font-weight: 600;">EVI B8/B4/B2
+                </td>
+                <td>Alta precisión en biomasa tropical densa: café, caña, plátano, aguacate.</td>
+                <td>EVI &lt; 0.2 en temporada activa de cultivo de alta densidad.</td>
+              </tr>
+              <tr>
+                <td style="color: var(--emerald-neon); font-family: var(--font-mono); font-weight: 600;">SWIR/NBR
+                  B11/B12</td>
+                <td>Estrés hídrico detectable hasta 2 semanas antes de ser visible.</td>
+                <td>NBR &lt; -0.1 con lluvia no prevista en zona de riego deficiente.</td>
+              </tr>
+              <tr>
+                <td style="color: var(--emerald-neon); font-family: var(--font-mono); font-weight: 600;">MNDWI B3/B11
+                </td>
+                <td>Acumulación de agua superficial, inundaciones incipientes.</td>
+                <td>MNDWI &gt; 0.2 en zona históricamente seca.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="reveal"
+          style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--emerald-mid); margin-top: 12px;">
+          Revisita: cada 5 días · Resolución: 10 m/px
+        </p>
+      </div>
+
+      <!-- Sentinel-1 Content -->
+      <div class="sentinel-content" id="sentinel1">
+        <div class="glass-card reveal">
+          <h3 style="color: var(--emerald-neon); margin-bottom: 16px;">Sentinel-1 SAR — La Ventaja Estructural del
+            Trópico</h3>
+          <p style="font-size: 0.95rem; color: var(--text-primary); line-height: 1.8;">
+            Sentinel-1 opera con <strong class="highlight">radar de apertura sintética (C-band)</strong>: penetra
+            nubosidad total.
+            En Centroamérica y el Caribe, donde la cobertura nubosa puede durar semanas enteras durante la temporada de
+            lluvias,
+            esto no es una ventaja secundaria — <strong style="color: var(--text-white);">es la única manera de
+              monitorear cultivos cuando más importa.</strong>
+          </p>
+          <p style="margin-top: 16px; font-size: 0.9rem; color: var(--text-secondary);">
+            El backscatter VV/VH detecta humedad del suelo y biomasa del dosel bajo cualquier condición.
+          </p>
+          <p style="margin-top: 12px; font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-gold);">
+            Umbral de alerta: variación &gt;2 dB respecto al baseline histórico de la parcela.
+          </p>
+        </div>
+      </div>
+
+      <!-- Sentinel-3 Content -->
+      <div class="sentinel-content" id="sentinel3">
+        <div class="glass-card reveal">
+          <h3 style="color: var(--emerald-neon); margin-bottom: 16px;">Predictor de Inicio de Lluvias</h3>
+          <p style="font-size: 0.95rem; color: var(--text-primary); line-height: 1.8;">
+            Las anomalías de temperatura superficial terrestre (LST) de Sentinel-3 combinadas con datos de precipitación
+            del Copernicus Climate Data Store permiten estimar el <strong class="highlight">inicio de la temporada de
+              lluvias
+              con 15 a 30 días de anticipación</strong> — información crítica para las decisiones de siembra que
+            <strong style="color: var(--text-white);">ningún otro sistema entrega hoy al pequeño agricultor en
+              LAC.</strong>
+          </p>
+        </div>
+      </div>
+
+      <!-- APIs Content -->
+      <div class="sentinel-content" id="apis">
+        <div class="data-table-wrapper reveal">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Plataforma / API</th>
+                <th>URL</th>
+                <th>Uso en Sistema Esmeralda</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="color: var(--emerald-bright); font-weight: 600;">Copernicus Data Space</td>
+                <td style="font-family: var(--font-mono); font-size: 0.8rem;">dataspace.copernicus.eu</td>
+                <td>Acceso OAuth2 a Sentinel Hub Process API. Núcleo del procesamiento EO.</td>
+              </tr>
+              <tr>
+                <td style="color: var(--emerald-bright); font-weight: 600;">Open-Meteo API</td>
+                <td style="font-family: var(--font-mono); font-size: 0.8rem;">api.open-meteo.com</td>
+                <td>Pronóstico meteorológico 7-16 días, gratuito, sin API key.</td>
+              </tr>
+              <tr>
+                <td style="color: var(--emerald-bright); font-weight: 600;">Copernicus CDS</td>
+                <td style="font-family: var(--font-mono); font-size: 0.8rem;">cds.climate.copernicus.eu</td>
+                <td>Anomalías de precipitación y temperatura histórica por zona.</td>
+              </tr>
+              <tr>
+                <td style="color: var(--emerald-bright); font-weight: 600;">FAOSTAT API</td>
+                <td style="font-family: var(--font-mono); font-size: 0.8rem;">fao.org/faostat</td>
+                <td>Precios históricos de cultivos por país y mes.</td>
+              </tr>
+              <tr>
+                <td style="color: var(--emerald-bright); font-weight: 600;">World Bank API</td>
+                <td style="font-family: var(--font-mono); font-size: 0.8rem;">api.worldbank.org/v2</td>
+                <td>Indicadores macroeconómicos agrícolas.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       SCORE DE RESILIENCIA
+       ══════════════════════════════════════════════════ -->
+  <section class="section score-section glow-border" id="score">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">04 · Score de Resiliencia</span>
+        <h2 class="section-title">El Satélite Emite el Primer Historial Crediticio</h2>
+        <p class="section-subtitle">
+          El 73% de los pequeños agricultores en LAC no tiene acceso a crédito formal.
+          El Score de Resiliencia cambia eso para siempre.
+        </p>
+      </div>
+
+      <!-- Score gauge + factors -->
+      <div class="score-display reveal">
+        <div class="score-gauge">
+          <svg viewBox="0 0 200 200">
+            <defs>
+              <linearGradient id="scoreGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#2d7a4f" />
+                <stop offset="50%" stop-color="#3dba76" />
+                <stop offset="100%" stop-color="#00ff88" />
+              </linearGradient>
+            </defs>
+            <circle class="gauge-bg" cx="100" cy="100" r="90" />
+            <circle class="gauge-fill" cx="100" cy="100" r="90" />
+          </svg>
+          <div class="gauge-value">
+            <div class="gauge-number"><span class="counter" data-target="55">0</span></div>
+            <div class="gauge-label">Score de Resiliencia</div>
+          </div>
+        </div>
+
+        <div class="score-factors">
+          <div class="score-factor">
+            <span class="factor-weight">30%</span>
+            <span class="factor-name">Salud Vegetal (NDVI/EVI)</span>
+            <div class="factor-bar">
+              <div class="factor-bar-fill" data-width="75%"></div>
+            </div>
+          </div>
+          <div class="score-factor">
+            <span class="factor-weight">25%</span>
+            <span class="factor-name">Disponibilidad Hídrica</span>
+            <div class="factor-bar">
+              <div class="factor-bar-fill" data-width="60%"></div>
+            </div>
+          </div>
+          <div class="score-factor">
+            <span class="factor-weight">20%</span>
+            <span class="factor-name">Riesgo Climático 30d</span>
+            <div class="factor-bar">
+              <div class="factor-bar-fill" data-width="45%"></div>
+            </div>
+          </div>
+          <div class="score-factor">
+            <span class="factor-weight">15%</span>
+            <span class="factor-name">Estabilidad Histórica</span>
+            <div class="factor-bar">
+              <div class="factor-bar-fill" data-width="55%"></div>
+            </div>
+          </div>
+          <div class="score-factor">
+            <span class="factor-weight">10%</span>
+            <span class="factor-name">Proximidad a Cosecha</span>
+            <div class="factor-bar">
+              <div class="factor-bar-fill" data-width="80%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Score scale -->
+      <div class="score-scale reveal">
+        <div class="score-level">
+          <div class="level-indicator resiliente"></div>
+          <div>
+            <div class="level-range">75 – 100</div>
+            <div class="level-name">■ RESILIENTE</div>
+            <div class="level-desc">Aprobación directa. Tasa preferencial. Monto máximo según superficie.</div>
+          </div>
+        </div>
+        <div class="score-level">
+          <div class="level-indicator estable"></div>
+          <div>
+            <div class="level-range">55 – 74</div>
+            <div class="level-name">■ ESTABLE</div>
+            <div class="level-desc">Condicional. Tasa media. Monitoreo mensual durante vigencia del crédito.</div>
+          </div>
+        </div>
+        <div class="score-level">
+          <div class="level-indicator vulnerable"></div>
+          <div>
+            <div class="level-range">35 – 54</div>
+            <div class="level-name">■ VULNERABLE</div>
+            <div class="level-desc">Requiere garantía colateral o aval comunitario. Monto reducido.</div>
+          </div>
+        </div>
+        <div class="score-level">
+          <div class="level-indicator crisis"></div>
+          <div>
+            <div class="level-range">0 – 34</div>
+            <div class="level-name">■ EN CRISIS</div>
+            <div class="level-desc">Pausado. Se activan alertas de intervención técnica vía Granjerita.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       6 MÓDULOS
+       ══════════════════════════════════════════════════ -->
+  <section class="section" id="modulos">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">05 · El Ecosistema</span>
+        <h2 class="section-title">Seis Módulos, Un Solo Ecosistema</h2>
+        <p class="section-subtitle">
+          Cada módulo es una pieza funcional del mismo sistema. Juntos crean la primera plataforma integral de decisión
+          satelital para el pequeño agricultor.
+        </p>
+      </div>
+
+      <div class="modules-grid">
+        <div class="module-card reveal stagger-1">
+          <span class="module-icon">🛰</span>
+          <span class="module-status active">✅ ACTIVO</span>
+          <h4>Visor Satelital</h4>
+          <p>Analiza tu lote con índices NDVI, EVI, humedad SAR y radar bajo nubes. La parcela vista desde el espacio en
+            tiempo real.</p>
+        </div>
+        <div class="module-card reveal stagger-2">
+          <span class="module-icon">💰</span>
+          <span class="module-status calibrated">✅ CALIBRADO</span>
+          <h4>Finanzas Predictivas</h4>
+          <p>Costos, ingresos estimados, ROI y microcréditos ajustados por observación terrestre real. El banco que el
+            satélite le otorga al agricultor.</p>
+        </div>
+        <div class="module-card reveal stagger-3">
+          <span class="module-icon">🏪</span>
+          <span class="module-status new-feat">✨ NUEVO</span>
+          <h4>Mercado Agroecológico</h4>
+          <p>Vende tu cosecha sin intermediarios. Compara precios locales vs. globales FAO. Negocia con tu Score como
+            respaldo.</p>
+        </div>
+        <div class="module-card reveal stagger-4">
+          <span class="module-icon">🌐</span>
+          <span class="module-status new-feat">✨ NUEVO</span>
+          <h4>Red Comunitaria</h4>
+          <p>Alertas tempranas de plagas, reportes climáticos y consejos compartidos. Con extensionistas INTA
+            integrados.</p>
+        </div>
+        <div class="module-card reveal stagger-5">
+          <span class="module-icon">📚</span>
+          <span class="module-status active">📚 E-LEARNING</span>
+          <h4>Capacitación Rural</h4>
+          <p>Lecciones interactivas sobre conservación del agua, salud del suelo y prácticas de temporada. Conocimiento
+            en tu móvil.</p>
+        </div>
+        <div class="module-card reveal stagger-6">
+          <span class="module-icon">🔧</span>
+          <span class="module-status calibrated">🔧 CALCULADORAS</span>
+          <h4>Herramientas Técnicas</h4>
+          <p>Calculadora de evapotranspiración ETo y dosificación exacta de nutrientes. Decisiones agronómicas precisas.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       GRANJERITA
+       ══════════════════════════════════════════════════ -->
+  <section class="section granjerita-section" id="granjerita">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">06 · Esmeralda Granjerita</span>
+        <h2 class="section-title">La IA que Convierte Datos en Acción</h2>
+        <p class="section-subtitle">
+          Granjerita no es un chatbot bonito. Es la razón por la que el sistema funciona.
+          Sin ella, el sistema más brillante muere en la primera pantalla.
+        </p>
+      </div>
+
+      <div class="granjerita-layout">
+        <div class="reveal-left">
+          <div class="granjerita-avatar-wrapper">
+            <div class="avatar-glow"></div>
+            <img src="assets/granjerita_avatar.png" alt="Esmeralda Granjerita - Asistente IA agrícola" loading="lazy">
+          </div>
+
+          <div class="chat-bubble" style="margin-top: 30px;">
+            <span class="chat-label">🌿 GRANJERITA dice:</span>
+            <p>"Tu cultivo está bajo en agua en el sector norte. Te recomiendo regar esa zona esta semana."</p>
+          </div>
+        </div>
+
+        <div class="granjerita-features reveal-right">
+          <div class="granjerita-feature">
+            <span class="feature-icon">🎙</span>
+            <div>
+              <h4>Interacción por Voz</h4>
+              <p>El agricultor habla directamente, sin escribir nada. Opera con datos móviles básicos.</p>
+            </div>
+          </div>
+          <div class="granjerita-feature">
+            <span class="feature-icon">💡</span>
+            <div>
+              <h4>Lenguaje Simple y Accionable</h4>
+              <p>Sin jerga técnica. Sin dashboards que interpretar. Una acción concreta por respuesta.</p>
+            </div>
+          </div>
+          <div class="granjerita-feature">
+            <span class="feature-icon">👤</span>
+            <div>
+              <h4>Avatar 3D con Expresiones</h4>
+              <p>Genera vínculo de confianza en comunidades donde la tecnología genera distancia.</p>
+            </div>
+          </div>
+          <div class="granjerita-feature">
+            <span class="feature-icon">🧠</span>
+            <div>
+              <h4>Memoria Contextual</h4>
+              <p>Recuerda historial de la parcela, cultivos previos y alertas anteriores. Recomendaciones
+                personalizadas.</p>
+            </div>
+          </div>
+          <div class="granjerita-feature">
+            <span class="feature-icon">🌎</span>
+            <div>
+              <h4>Multilingüe: Español + Miskito</h4>
+              <p>Primera plataforma agrícola que habla miskito. 150,000+ hablantes nativos en Nicaragua y Honduras.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       MERCADO AGROECOLÓGICO
+       ══════════════════════════════════════════════════ -->
+  <section class="section" id="mercado">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">07 · Mercado Agroecológico</span>
+        <h2 class="section-title">Venta Directa Justificada por Satélite</h2>
+        <p class="section-subtitle">
+          Don Carlos negocia desde los datos, no desde la urgencia. El Score como credencial de calidad.
+        </p>
+      </div>
+
+      <!-- Price comparison -->
+      <div class="price-comparison reveal">
+        <div class="price-card">
+          <div class="price-label">Acopiador Rápido</div>
+          <div class="price-value price-bad">$0.16<span style="font-size: 0.7em; color: var(--text-muted);">/kg</span>
+          </div>
+          <div class="price-diff price-bad">−27.3% vs referencia</div>
+        </div>
+        <div class="price-card highlight-card">
+          <div class="price-label">Cooperativa con Score</div>
+          <div class="price-value price-good">$0.26<span style="font-size: 0.7em; color: var(--text-muted);">/kg</span>
+          </div>
+          <div class="price-diff price-good">+18.2% vs referencia</div>
+        </div>
+        <div class="price-card">
+          <div class="price-label">Referencia FAO Internacional</div>
+          <div class="price-value" style="color: var(--text-white);">$0.22<span
+              style="font-size: 0.7em; color: var(--text-muted);">/kg</span></div>
+          <div class="price-diff" style="color: var(--text-muted);">Precio base</div>
+        </div>
+      </div>
+
+      <img src="assets/satellite_parcelas.png" alt="Parcelas agrícolas con análisis NDVI" class="section-image reveal"
+        style="margin-top: 30px;" loading="lazy">
+
+      <div class="mercado-features">
+        <div class="mercado-feature reveal stagger-1">
+          <span class="feature-emoji">📤</span>
+          <h4>Publicación Directa de Cosecha</h4>
+          <p>El agricultor publica su lote con precio, ubicación y Score de Resiliencia vinculado. Sin intermediarios.
+            Elimina la asimetría de información.</p>
+        </div>
+        <div class="mercado-feature reveal stagger-2">
+          <span class="feature-emoji">📉</span>
+          <h4>Analizador de Precios en Tiempo Real</h4>
+          <p>Compara cotizaciones globales FAO vs. precio local de cooperativas vs. acopiadores rápidos. El agricultor
+            sabe cuánto vale su producto.</p>
+        </div>
+        <div class="mercado-feature reveal stagger-3">
+          <span class="feature-emoji">🛡</span>
+          <h4>Negociación Basada en Score</h4>
+          <p>El Score de Resiliencia funciona como credencial de calidad para el comprador. Transforma un dato satelital
+            en poder de negociación.</p>
+        </div>
+        <div class="mercado-feature reveal stagger-4">
+          <span class="feature-emoji">🌿</span>
+          <h4>Comercio Justo Verificable</h4>
+          <p>La calidad del proceso queda registrada por el satélite. Potencial de certificación de origen para mercados
+            premium internacionales.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       RED COMUNITARIA
+       ══════════════════════════════════════════════════ -->
+  <section class="section" id="red">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">08 · Red Comunitaria del Campo</span>
+        <h2 class="section-title">Inteligencia Colectiva Potenciada por Satélite</h2>
+        <p class="section-subtitle">
+          Cada agricultor activo es un sensor humano complementario al satélite.
+        </p>
+      </div>
+
+      <div class="community-layout">
+        <div class="community-story reveal-left">
+          <h4
+            style="color: var(--emerald-neon); font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.15em; margin-bottom: 20px;">
+            EJEMPLO REAL · CHINANDEGA, NICARAGUA
+          </h4>
+          <div class="story-timeline">
+            <div class="timeline-event">
+              <div class="event-dot"></div>
+              <div>
+                <div class="event-user">🌽 Don Carlos</div>
+                <div class="event-text">Detectó primeros brotes de pulgón verde en su parcela de maíz. El satélite ya
+                  marcaba estrés leve.</div>
+              </div>
+            </div>
+            <div class="timeline-event">
+              <div class="event-dot"></div>
+              <div>
+                <div class="event-user">📡 Sistema Esmeralda</div>
+                <div class="event-text">Correlación confirmada: NDVI bajo + reporte humano = alerta elevada a acción
+                  prioritaria.</div>
+              </div>
+            </div>
+            <div class="timeline-event">
+              <div class="event-dot"></div>
+              <div>
+                <div class="event-user">👨‍🔬 Ing. Ernesto Silva · INTA</div>
+                <div class="event-text">Respondió en minutos y anunció visita técnica al sector.</div>
+              </div>
+            </div>
+            <div class="timeline-event">
+              <div class="event-dot"></div>
+              <div>
+                <div class="event-user">🫘 María Gutiérrez</div>
+                <div class="event-text">Inspeccionó su frijolar de inmediato. Tres agricultores, un satélite, cero
+                  pérdidas por plaga.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="community-features-list reveal-right">
+          <div class="community-feat">
+            <span class="cf-icon">🚨</span>
+            <div>
+              <h4>Alertas Tempranas Colaborativas</h4>
+              <p>Los agricultores reportan señales que el satélite detecta pero no puede clasificar. El conocimiento
+                local complementa el dato espacial.</p>
+            </div>
+          </div>
+          <div class="community-feat">
+            <span class="cf-icon">🌧</span>
+            <div>
+              <h4>Reportes Climáticos Locales</h4>
+              <p>Condiciones de microclima que los modelos globales no capturan — lluvias localizadas, granizo, vientos.
+              </p>
+            </div>
+          </div>
+          <div class="community-feat">
+            <span class="cf-icon">🧓</span>
+            <div>
+              <h4>Consejos Prácticos de Temporada</h4>
+              <p>Experiencia de agricultores veteranos compartida con productores jóvenes.</p>
+            </div>
+          </div>
+          <div class="community-feat">
+            <span class="cf-icon">👨‍🔬</span>
+            <div>
+              <h4>Conexión con Extensionistas INTA</h4>
+              <p>Técnicos participan activamente, priorizando visitas según reportes + datos satelitales.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       EQUIPO
+       ══════════════════════════════════════════════════ -->
+  <section class="section team-section" id="equipo">
+    <div class="team-bg">
+      <img src="assets/team_background.png" alt="Campos agrícolas de Centroamérica" loading="lazy">
+    </div>
+    <div class="container">
+      <div class="reveal" style="position: relative; z-index: 1;">
+        <span class="section-label">09 · Nuestro Equipo</span>
+        <h2 class="section-title">Dos Disciplinas, Un Solo Ecosistema</h2>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-member reveal stagger-1">
+          <div class="member-avatar">👩‍💼</div>
+          <h3>Esmeralda Pérez</h3>
+          <span class="member-role">Estrategia, Finanzas e Impacto Social</span>
+          <p class="member-bio">
+            Licenciada en Administración con énfasis en Finanzas. Intercambio académico en Rhine-Waal University,
+            Alemania — donde nació Copernicus.
+          </p>
+          <ul class="member-leads">
+            <li>Arquitectura del Score como instrumento financiero</li>
+            <li>Modelo de negocio y sostenibilidad</li>
+            <li>Alianzas con CAF, IFAD, BID</li>
+            <li>Experiencia de usuario de Granjerita</li>
+            <li>Narrativa y posicionamiento del proyecto</li>
+          </ul>
+        </div>
+
+        <div class="team-member reveal stagger-2">
+          <div class="member-avatar">👨‍💻</div>
+          <h3>Augusto Ascencio</h3>
+          <span class="member-role">Arquitectura Tecnológica e IA</span>
+          <p class="member-bio">
+            Ingeniero Mecatrónico, especializado en sistemas de control, integración tecnológica e IA. La mecatrónica
+            permite pensar la plataforma como un ecosistema.
+          </p>
+          <ul class="member-leads">
+            <li>Integración APIs satelitales (Copernicus, GEE)</li>
+            <li>Procesamiento multiespectral: NDVI, EVI, SAR</li>
+            <li>Gradient Boosting Regressor para predicción</li>
+            <li>Esmeralda Granjerita: IA, voz, avatar 3D</li>
+            <li>Infraestructura cloud y base de datos geoespacial</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="team-quote reveal" style="position: relative; z-index: 1;">
+        <p>
+          "Augusto construye el sistema. Esmeralda lo hace sostenible.
+          Augusto habla con los datos. Esmeralda habla con las personas."
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       MODELO DE NEGOCIO
+       ══════════════════════════════════════════════════ -->
+  <section class="section grid-bg" id="negocio">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">10 · Modelo de Negocio</span>
+        <h2 class="section-title">Adopción por Fases, Sostenibilidad Real</h2>
+        <p class="section-subtitle">
+          Principio rector: el acceso básico es <strong class="highlight">gratuito</strong> para el pequeño agricultor
+          individual.
+        </p>
+      </div>
+
+      <div class="business-layers reveal">
+        <div class="business-layer free-layer">
+          <span class="layer-name">Capa 1 · Agricultores</span>
+          <span class="layer-price">GRATUITO</span>
+          <span class="layer-desc">1 parcela, alertas básicas, NDVI mensual, Score básico, Granjerita web, Mercado, Red
+            Comunitaria.</span>
+        </div>
+        <div class="business-layer">
+          <span class="layer-name">Capa 2 · Cooperativas</span>
+          <span class="layer-price">$15–25/mes</span>
+          <span class="layer-desc">Parcelas ilimitadas, Score completo, reportes PDF/Excel, alertas WhatsApp. Primer
+            comprador ancla.</span>
+        </div>
+        <div class="business-layer">
+          <span class="layer-name">Capa 3 · API Financiera</span>
+          <span class="layer-price">$200–800/mes</span>
+          <span class="layer-desc">Score programático para evaluación crediticia. Se activa después de validación con
+            datos de campo.</span>
+        </div>
+        <div class="business-layer">
+          <span class="layer-name">Capa 4 · Gobierno</span>
+          <span class="layer-price">$3K–15K/proy</span>
+          <span class="layer-desc">Monitoreo de seguridad alimentaria regional, reportes para fondos climáticos
+            internacionales.</span>
+        </div>
+        <div class="business-layer">
+          <span class="layer-name">Capa 5 · Fondos Climáticos</span>
+          <span class="layer-price">$50K–500K</span>
+          <span class="layer-desc">GCF, IFAD, BID LAB, USAID, GIZ. Elegible por impacto directo en adaptación y
+            seguridad alimentaria.</span>
+        </div>
+      </div>
+
+      <!-- Financial projection -->
+      <h3 class="reveal"
+        style="color: var(--text-white); font-size: 1.1rem; margin-top: 50px; margin-bottom: 20px; font-family: var(--font-body);">
+        Proyección Financiera <span style="color: var(--text-muted); font-weight: 400;">(escenario conservador)</span>
+      </h3>
+
+      <div class="financial-table-wrapper reveal">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Fuente de Ingreso</th>
+              <th>Año 1 (Piloto)</th>
+              <th>Año 2 (Validación)</th>
+              <th>Año 3 (Escala)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Financiamiento climático</td>
+              <td style="color: var(--emerald-bright);">$15,000</td>
+              <td style="color: var(--emerald-bright);">$25,000</td>
+              <td style="color: var(--emerald-bright);">$40,000</td>
+            </tr>
+            <tr>
+              <td>Suscripciones cooperativas</td>
+              <td style="color: var(--text-muted);">$0</td>
+              <td style="color: var(--emerald-bright);">$3,600</td>
+              <td style="color: var(--emerald-bright);">$10,800</td>
+            </tr>
+            <tr>
+              <td>API instituciones financieras</td>
+              <td style="color: var(--text-muted);">$0</td>
+              <td style="color: var(--text-muted);">$0</td>
+              <td style="color: var(--emerald-bright);">$4,800</td>
+            </tr>
+            <tr>
+              <td>Contratos gubernamentales</td>
+              <td style="color: var(--text-muted);">$0</td>
+              <td style="color: var(--emerald-bright);">$5,000</td>
+              <td style="color: var(--emerald-bright);">$12,000</td>
+            </tr>
+            <tr class="row-total">
+              <td>RESULTADO NETO</td>
+              <td style="color: var(--emerald-neon); font-family: var(--font-display);">+$3,000</td>
+              <td style="color: var(--emerald-neon); font-family: var(--font-display);">+$11,600</td>
+              <td style="color: var(--emerald-neon); font-family: var(--font-display);">+$27,600</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       IMPACTO & ROADMAP
+       ══════════════════════════════════════════════════ -->
+  <section class="section roadmap-section" id="impacto">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">11 · Impacto Proyectado</span>
+        <h2 class="section-title">Hipótesis de Piloto con Base Real</h2>
+      </div>
+
+      <!-- Impact stats -->
+      <div class="impact-stats reveal">
+        <div class="impact-stat">
+          <div class="number"><span class="counter" data-target="24" data-prefix="~$" data-suffix="K">0</span></div>
+          <div class="label">Pérdidas potencialmente evitadas</div>
+          <div class="source">100 agricultores × 30% reducción · UNDRR 2024</div>
+        </div>
+        <div class="impact-stat">
+          <div class="number"><span class="counter" data-target="15" data-prefix="~$" data-suffix="K">0</span></div>
+          <div class="label">Capital potencialmente desbloqueado</div>
+          <div class="source">30% accede a crédito promedio $500 USD</div>
+        </div>
+        <div class="impact-stat">
+          <div class="number"><span class="counter" data-target="98" data-suffix="%">0</span></div>
+          <div class="label">Reducción costo evaluación crediticia</div>
+          <div class="source">$50 visita campo → $1 API Score</div>
+        </div>
+        <div class="impact-stat">
+          <div class="number"><span class="counter" data-target="50" data-suffix="K+">0</span></div>
+          <div class="label">Agricultores potenciales en año 5</div>
+          <div class="source">Costo marginal de expansión ≈ cero</div>
+        </div>
+      </div>
+
+      <!-- Roadmap -->
+      <h3 class="reveal"
+        style="color: var(--text-white); font-size: 1.2rem; margin-top: 60px; margin-bottom: 10px; font-family: var(--font-body);">
+        Hoja de Ruta por Fases
+      </h3>
+
+      <div class="roadmap-timeline reveal">
+        <div class="roadmap-item">
+          <div class="roadmap-phase">v1 · Validación Funcional</div>
+          <div class="roadmap-period">Meses 1 – 6</div>
+          <div class="roadmap-desc">
+            Piloto con 2 cooperativas, 50 parcelas reales en Chinandega. Score validado con institución microfinanciera.
+            Mercado con primeras transacciones directas.
+          </div>
+        </div>
+        <div class="roadmap-item">
+          <div class="roadmap-phase">v2 · Expansión Técnica</div>
+          <div class="roadmap-period">Meses 7 – 18</div>
+          <div class="roadmap-desc">
+            Series NDVI automatizadas. Sentinel-3 LST completo. App móvil PWA.
+            Integración de precios en tiempo real CME/CBOT.
+          </div>
+        </div>
+        <div class="roadmap-item">
+          <div class="roadmap-phase">v3 · Reentrenamiento ML</div>
+          <div class="roadmap-period">Meses 13 – 24</div>
+          <div class="roadmap-desc">
+            Modelo reentrenado con datos reales de campo (+30-40% precisión).
+            Diferenciación por variedad de cultivo y región agroclimática.
+          </div>
+        </div>
+        <div class="roadmap-item">
+          <div class="roadmap-phase">v4 · Integraciones Financieras</div>
+          <div class="roadmap-period">Año 2 – 3</div>
+          <div class="roadmap-desc">
+            Desembolso de crédito condicional integrado. Seguros paramétricos.
+            Granjerita multilingüe: español + 4 lenguas indígenas.
+          </div>
+        </div>
+        <div class="roadmap-item">
+          <div class="roadmap-phase">v5 · Ecosistema Regional LAC</div>
+          <div class="roadmap-period">Año 3 – 5</div>
+          <div class="roadmap-desc">
+            10+ países. 50,000+ agricultores activos. API pública para investigación.
+            Soporte a políticas públicas nacionales.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       CTA FINAL
+       ══════════════════════════════════════════════════ -->
+  <section class="section" style="text-align: center;">
+    <div class="container">
+      <div class="reveal" style="max-width: 700px; margin: 0 auto;">
+        <h2
+          style="font-size: clamp(1.5rem, 3.5vw, 2.5rem); background: linear-gradient(135deg, var(--text-white), var(--emerald-neon)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 24px;">
+          Los datos satelitales de Copernicus ya están ahí.<br>
+          La inteligencia artificial ya existe.<br>
+          Las cooperativas ya necesitan este sistema.
+        </h2>
+        <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 30px; line-height: 1.8;">
+          Sistema Esmeralda no inventó ninguna de esas realidades. <strong class="highlight">Las conectó.</strong>
+        </p>
+        <p
+          style="font-size: 1.3rem; color: var(--emerald-neon); font-weight: 600; text-shadow: 0 0 30px rgba(0, 255, 136, 0.4);">
+          El espacio ya está mirando cada parcela cada cinco días.<br>
+          <strong style="color: var(--text-white);">Ahora Don Carlos lo sabe.</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       FOOTER
+       ══════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-logo">🛰 Sistema Esmeralda</div>
+          <p>
+            Plataforma de decisión satelital para el pequeño agricultor de América Latina y el Caribe.
+            Construido sobre datos Copernicus abiertos, IA multimodal e inclusión financiera.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Ecosistema</h4>
+          <ul>
+            <li><a href="#score">Score de Resiliencia</a></li>
+            <li><a href="#granjerita">Granjerita IA</a></li>
+            <li><a href="#mercado">Mercado Agroecológico</a></li>
+            <li><a href="#red">Red Comunitaria</a></li>
+            <li><a href="#modulos">Todos los Módulos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Proyecto</h4>
+          <ul>
+            <li><a href="#equipo">Nuestro Equipo</a></li>
+            <li><a href="#negocio">Modelo de Negocio</a></li>
+            <li><a href="#impacto">Impacto & Roadmap</a></li>
+            <li><a href="#copernicus">Datos Copernicus</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Sistema Esmeralda · Esmeralda Pérez & Augusto Ascencio · Chinandega, Nicaragua</span>
+        <span class="footer-copernicus">
+          🇪🇺 Powered by Copernicus · Sentinel-1 · Sentinel-2 · Sentinel-3 · CDS
+        </span>
+        <span>CopernicusLAC Hackathon 2026 · Challenge 1: Resiliencia de Pequeños Agricultores</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════ SCRIPTS ══════ -->
+  <script src="particles.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
